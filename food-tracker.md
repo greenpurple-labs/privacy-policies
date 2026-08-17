@@ -60,4 +60,6 @@ We may update this policy when the app's features or data practices change. We w
 
 ## Contact
 
-For privacy questions or requests, contact greenpurple.labs@gmail.com
+For privacy questions or requests, contact:
+
+greenpurple.labs@gmail.com
